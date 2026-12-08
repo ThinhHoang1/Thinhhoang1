@@ -2,10 +2,11 @@
   "username": "ThinhHoang1",
   "name": "THINH HOANG",
   "fullName": "Hoàng Hưng Thịnh",
-  "role": "AI Agent Engineer",
-  "location": "VIETNAM · UTC+7",
+  "role": "Founder @ ThinhHoang Technology · AI Engineer",
+  "location": "DONG HOI, VIETNAM · UTC+7",
   "timezone": "Asia/Ho_Chi_Minh",
   "typed": [
+    "building ThinhHoang Technology — thinhhoangtech.com",
     "shipping AI sales agents on Messenger & Zalo",
     "OpenClaw plugins · skills · agent workspaces",
     "{total} contributions in the last 12 months",
@@ -18,19 +19,23 @@
     "TypeScript",
     "Python"
   ],
-  "intro": "I build AI agents that work in production: sales agents that answer customers on Messenger, Zalo and Facebook Page comments, recognize products from customer photos, take orders in Vietnamese and know when to hand off to a human. Around them I build the platform pieces: OpenClaw plugins and skills, schema-driven dashboards, webhook services that survive multiple replicas, and E2E suites that test like a real user. That code is private, so this page shows what it taught me instead. Every number here comes from real data.",
+  "intro": "Founder of **ThinhHoang Technology** (Thinh Hoang Technology — [thinhhoangtech.com](https://thinhhoangtech.com)), an independent Digital Growth, Custom Website & AI Automation Studio based in Dong Hoi, Vietnam, serving clients nationwide and worldwide. I build AI agents that work in production: sales agents that answer customers on Messenger, Zalo and Facebook Page comments, recognize products from customer photos, take orders in Vietnamese and know when to hand off to a human. Around them I build the platform pieces: OpenClaw plugins and skills, schema-driven dashboards, webhook services that survive multiple replicas, and E2E suites that test like a real user. That code is private, so this page shows what it taught me instead. Every number here comes from real data.",
   "socials": [
+    {
+      "label": "ThinhHoang Technology (thinhhoangtech.com)",
+      "url": "https://thinhhoangtech.com"
+    },
+    {
+      "label": "hello@thinhhoangtech.com",
+      "url": "mailto:hello@thinhhoangtech.com"
+    },
     {
       "label": "LinkedIn",
       "url": "https://www.linkedin.com/in/thinhhh/"
     },
     {
-      "label": "hthinhaien@gmail.com",
-      "url": "mailto:hthinhaien@gmail.com"
-    },
-    {
-      "label": "Facebook",
-      "url": "https://www.facebook.com/profile.php?id=100082113433852"
+      "label": "Facebook Fanpage",
+      "url": "https://www.facebook.com/profile.php?id=61597147928800"
     }
   ],
   "core": {
@@ -71,6 +76,20 @@
     ]
   },
   "projects": [
+    {
+      "id": "thinhhoang-tech",
+      "url": "https://thinhhoangtech.com",
+      "title": "ThinhHoang Technology",
+      "status": "live",
+      "badge": "STUDIO · LIVE",
+      "desc": "Independent Digital Growth & AI Automation Studio (thinhhoangtech.com): fast mobile-first Websites, Local SEO & Google Maps, 24/7 AI Customer Assistants, and 40+ App Workspace Automation for Vietnam & Global clients.",
+      "tags": [
+        "Next.js",
+        "AI Agents",
+        "SEO & GEO",
+        "40+ Apps"
+      ]
+    },
     {
       "id": "private",
       "title": "AI Sales Agents",
