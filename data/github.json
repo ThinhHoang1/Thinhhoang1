@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T08:31:26.002Z",
+  "fetchedAt": "2026-12-12T08:44:35.101Z",
   "calendar": {
     "2025-12-07": 0,
     "2025-12-08": 0,
@@ -370,7 +370,8 @@
     "2026-12-08": 0,
     "2026-12-09": 0,
     "2026-12-10": 0,
-    "2026-12-11": 0
+    "2026-12-11": 1,
+    "2026-12-12": 0
   },
   "repos": {
     "ai-agent-system-design": {
@@ -402,6 +403,10 @@
       "language": "JavaScript"
     },
     "video-studio": {
+      "stars": 0,
+      "language": "TypeScript"
+    },
+    "yuxivo-fanpage-bot": {
       "stars": 0,
       "language": "TypeScript"
     }

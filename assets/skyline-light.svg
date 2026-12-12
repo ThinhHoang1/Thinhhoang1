@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
-<title id="title">Activity skyline</title><desc id="desc">972 contributions in the last 12 months across 93 active days; best day 35 on 2026-07-08.</desc>
+<title id="title">Activity skyline</title><desc id="desc">973 contributions in the last 12 months across 94 active days; best day 35 on 2026-07-08.</desc>
 <style>
 .s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}.m{font-family:ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
 .drift{animation:drift 18s ease-in-out infinite alternate}.d1{animation-duration:23s}.d2{animation-duration:29s}
@@ -25,12 +25,12 @@
 <rect width="1200" height="540" fill="url(#dots)" mask="url(#fade)"/>
 <text class="m" x="40" y="46" font-size="12" letter-spacing="2" fill="#0891b2">02 // ACTIVITY SKYLINE</text>
 <text class="s" x="40" y="74" font-size="22" font-weight="700" fill="#0b1220">One tower per day, last 12 months</text>
-<text class="s" x="40" y="158" font-size="64" font-weight="800" fill="url(#brand)">972</text>
-<text class="s" x="40" y="186" font-size="15" fill="#56627a">contributions · <tspan fill="#0b1220">908</tspan> private · <tspan fill="#0b1220">64</tspan> public</text>
-<text class="s" x="40" y="236" font-size="26" font-weight="700" fill="#0b1220">93</text>
+<text class="s" x="40" y="158" font-size="64" font-weight="800" fill="url(#brand)">973</text>
+<text class="s" x="40" y="186" font-size="15" fill="#56627a">contributions · <tspan fill="#0b1220">908</tspan> private · <tspan fill="#0b1220">65</tspan> public</text>
+<text class="s" x="40" y="236" font-size="26" font-weight="700" fill="#0b1220">94</text>
 <text class="m" x="40" y="255" font-size="11" letter-spacing="1" fill="#56627a">ACTIVE DAYS</text><text class="s" x="160" y="236" font-size="26" font-weight="700" fill="#0b1220">6d</text>
 <text class="m" x="160" y="255" font-size="11" letter-spacing="1" fill="#56627a">LONGEST STREAK</text>
-<text class="s" x="40" y="296" font-size="26" font-weight="700" fill="#0b1220">0d</text>
+<text class="s" x="40" y="296" font-size="26" font-weight="700" fill="#0b1220">1d</text>
 <text class="m" x="40" y="315" font-size="11" letter-spacing="1" fill="#56627a">CURRENT STREAK</text><text class="s" x="160" y="296" font-size="26" font-weight="700" fill="#0b1220">35</text>
 <text class="m" x="160" y="315" font-size="11" letter-spacing="1" fill="#56627a">BEST · JUL 8</text>
 <polygon points="290.4,467.3 363.7,514.9 363.7,523.9 290.4,476.3" fill="#d0d4d9"/>
@@ -60,7 +60,9 @@
 <polygon points="1085.3,273.3 1096.1,270.2 1103.1,274.7 1092.3,277.8" fill="#e9eef5"/>
 <polygon points="1022.7,274 1033.5,270.9 1040.5,275.4 1029.7,278.5" fill="#e9eef5"/>
 <polygon points="960.1,274.7 970.9,271.6 977.9,276.1 967.1,279.2" fill="#e9eef5"/>
-<polygon points="1109.3,275.1 1120.1,272 1127.1,276.5 1116.3,279.6" fill="#e9eef5"/>
+<g class="tw" style="animation-delay:1392ms"><title>1 on Dec 11</title>
+<polygon points="1109.3,251.2 1116.3,255.7 1116.3,279.6 1109.3,275.1" fill="#87bfce"/>
+<polygon points="1116.3,255.7 1127.1,252.5 1127.1,276.5 1116.3,279.6" fill="#6c98a8"/><polygon points="1109.3,251.2 1120.1,248 1127.1,252.5 1116.3,255.7" fill="#b0ecf8"/></g>
 <polygon points="1046.7,275.8 1057.5,272.7 1064.5,277.2 1053.7,280.3" fill="#e9eef5"/>
 <polygon points="984.1,276.5 994.9,273.4 1001.9,277.9 991.1,281" fill="#e9eef5"/>
 <polygon points="1070.7,277.6 1081.5,274.5 1088.5,279 1077.7,282.1" fill="#e9eef5"/>
@@ -69,6 +71,7 @@
 <polygon points="1094.7,279.4 1105.5,276.3 1112.5,280.8 1101.7,283.9" fill="#e9eef5"/>
 <polygon points="1032.1,280.1 1042.9,277 1049.9,281.5 1039.1,284.6" fill="#e9eef5"/>
 <polygon points="969.5,280.8 980.3,277.7 987.3,282.2 976.5,285.3" fill="#e9eef5"/>
+<polygon points="1118.7,281.2 1129.5,278.1 1136.5,282.6 1125.7,285.7" fill="#e9eef5"/>
 <polygon points="1056.1,281.9 1066.9,278.8 1073.9,283.3 1063.1,286.4" fill="#e9eef5"/>
 <polygon points="993.5,282.6 1004.3,279.5 1011.3,284 1000.5,287.1" fill="#e9eef5"/>
 <polygon points="930.9,283.3 941.7,280.2 948.7,284.7 937.9,287.8" fill="#e9eef5"/>
@@ -182,8 +185,8 @@
 <polygon points="948.7,322.4 959.5,319.3 966.5,323.8 955.7,326.9" fill="#e9eef5"/>
 <polygon points="886.1,323.1 896.9,320 903.9,324.5 893.1,327.6" fill="#e9eef5"/>
 <g class="tw" style="animation-delay:918ms"><title>9 on Aug 10</title>
-<polygon points="823.5,262 830.5,266.6 830.5,328.3 823.5,323.8" fill="#21a1bc"/>
-<polygon points="830.5,266.6 841.3,263.4 841.3,325.2 830.5,328.3" fill="#20829b"/><polygon points="823.5,262 834.3,258.9 841.3,263.4 830.5,266.6" fill="#3dcae4"/></g>
+<polygon points="823.5,262 830.5,266.6 830.5,328.3 823.5,323.8" fill="#7351cd"/>
+<polygon points="830.5,266.6 841.3,263.4 841.3,325.2 830.5,328.3" fill="#5d47a7"/><polygon points="823.5,262 834.3,258.9 841.3,263.4 830.5,266.6" fill="#9970f7"/></g>
 <polygon points="972.7,324.2 983.5,321.1 990.5,325.6 979.7,328.7" fill="#e9eef5"/>
 <g class="tw" style="animation-delay:1046ms"><title>34 on Sep 10</title>
 <polygon points="910.1,209.5 917.1,214.1 917.1,329.4 910.1,324.9" fill="#b1276a"/>
@@ -221,8 +224,8 @@
 <polygon points="818.3,334.2 829.1,331.1 836.1,335.6 825.3,338.7" fill="#e9eef5"/>
 <polygon points="755.7,334.9 766.5,331.8 773.5,336.3 762.7,339.4" fill="#e9eef5"/>
 <g class="tw" style="animation-delay:1028ms"><title>9 on Sep 4</title>
-<polygon points="904.9,273.5 911.9,278.1 911.9,339.8 904.9,335.3" fill="#21a1bc"/>
-<polygon points="911.9,278.1 922.7,274.9 922.7,336.7 911.9,339.8" fill="#20829b"/><polygon points="904.9,273.5 915.7,270.4 922.7,274.9 911.9,278.1" fill="#3dcae4"/></g>
+<polygon points="904.9,273.5 911.9,278.1 911.9,339.8 904.9,335.3" fill="#7351cd"/>
+<polygon points="911.9,278.1 922.7,274.9 922.7,336.7 911.9,339.8" fill="#5d47a7"/><polygon points="904.9,273.5 915.7,270.4 922.7,274.9 911.9,278.1" fill="#9970f7"/></g>
 <g class="tw" style="animation-delay:934ms"><title>11 on Aug 12</title>
 <polygon points="842.3,268.2 849.3,272.8 849.3,340.5 842.3,336" fill="#7351cd"/>
 <polygon points="849.3,272.8 860.1,269.6 860.1,337.4 849.3,340.5" fill="#5d47a7"/><polygon points="842.3,268.2 853.1,265.1 860.1,269.6 849.3,272.8" fill="#9970f7"/></g>
@@ -254,8 +257,8 @@
 <polygon points="789.1,267 796.1,271.5 796.1,347.3 789.1,342.8" fill="#7351cd"/>
 <polygon points="796.1,271.5 806.9,268.3 806.9,344.2 796.1,347.3" fill="#5d47a7"/><polygon points="789.1,267 799.9,263.8 806.9,268.3 796.1,271.5" fill="#9970f7"/></g>
 <g class="tw" style="animation-delay:754ms"><title>9 on Jun 28</title>
-<polygon points="726.5,281.7 733.5,286.3 733.5,348 726.5,343.5" fill="#21a1bc"/>
-<polygon points="733.5,286.3 744.3,283.1 744.3,344.9 733.5,348" fill="#20829b"/><polygon points="726.5,281.7 737.3,278.6 744.3,283.1 733.5,286.3" fill="#3dcae4"/></g>
+<polygon points="726.5,281.7 733.5,286.3 733.5,348 726.5,343.5" fill="#7351cd"/>
+<polygon points="733.5,286.3 744.3,283.1 744.3,344.9 733.5,348" fill="#5d47a7"/><polygon points="726.5,281.7 737.3,278.6 744.3,283.1 733.5,286.3" fill="#9970f7"/></g>
 <g class="tw" style="animation-delay:976ms"><title>21 on Aug 21</title>
 <polygon points="875.7,252.2 882.7,256.7 882.7,348.4 875.7,343.9" fill="#b1276a"/>
 <polygon points="882.7,256.7 893.5,253.5 893.5,345.3 882.7,348.4" fill="#8c285e"/><polygon points="875.7,252.2 886.5,249 893.5,253.5 882.7,256.7" fill="#df4187"/></g>
@@ -317,8 +320,8 @@
 <polygon points="793.3,288.8 800.3,293.3 800.3,363.8 793.3,359.3" fill="#7351cd"/>
 <polygon points="800.3,293.3 811.1,290.1 811.1,360.7 800.3,363.8" fill="#5d47a7"/><polygon points="793.3,288.8 804.1,285.6 811.1,290.1 800.3,293.3" fill="#9970f7"/></g>
 <g class="tw" style="animation-delay:744ms"><title>9 on Jun 23</title>
-<polygon points="730.7,298.2 737.7,302.8 737.7,364.5 730.7,360" fill="#21a1bc"/>
-<polygon points="737.7,302.8 748.5,299.6 748.5,361.4 737.7,364.5" fill="#20829b"/><polygon points="730.7,298.2 741.5,295.1 748.5,299.6 737.7,302.8" fill="#3dcae4"/></g>
+<polygon points="730.7,298.2 737.7,302.8 737.7,364.5 730.7,360" fill="#7351cd"/>
+<polygon points="737.7,302.8 748.5,299.6 748.5,361.4 737.7,364.5" fill="#5d47a7"/><polygon points="730.7,298.2 741.5,295.1 748.5,299.6 737.7,302.8" fill="#9970f7"/></g>
 <polygon points="668.1,360.7 678.9,357.6 685.9,362.1 675.1,365.2" fill="#e9eef5"/>
 <g class="tw" style="animation-delay:872ms"><title>1 on Jul 24</title>
 <polygon points="817.3,337.2 824.3,341.7 824.3,365.6 817.3,361.1" fill="#87bfce"/>
@@ -339,15 +342,15 @@
 <polygon points="802.7,333.7 809.7,338.2 809.7,369.9 802.7,365.4" fill="#87bfce"/>
 <polygon points="809.7,338.2 820.5,335 820.5,366.8 809.7,369.9" fill="#6c98a8"/><polygon points="802.7,333.7 813.5,330.5 820.5,335 809.7,338.2" fill="#b0ecf8"/></g>
 <g class="tw" style="animation-delay:752ms"><title>9 on Jun 24</title>
-<polygon points="740.1,304.3 747.1,308.9 747.1,370.6 740.1,366.1" fill="#21a1bc"/>
-<polygon points="747.1,308.9 757.9,305.7 757.9,367.5 747.1,370.6" fill="#20829b"/><polygon points="740.1,304.3 750.9,301.2 757.9,305.7 747.1,308.9" fill="#3dcae4"/></g>
+<polygon points="740.1,304.3 747.1,308.9 747.1,370.6 740.1,366.1" fill="#7351cd"/>
+<polygon points="747.1,308.9 757.9,305.7 757.9,367.5 747.1,370.6" fill="#5d47a7"/><polygon points="740.1,304.3 750.9,301.2 757.9,305.7 747.1,308.9" fill="#9970f7"/></g>
 <g class="tw" style="animation-delay:658ms"><title>29 on Jun 1</title>
 <polygon points="677.5,259.9 684.5,264.4 684.5,371.3 677.5,366.8" fill="#b1276a"/>
 <polygon points="684.5,264.4 695.3,261.2 695.3,368.2 684.5,371.3" fill="#8c285e"/><polygon points="677.5,259.9 688.3,256.7 695.3,261.2 684.5,264.4" fill="#df4187"/></g>
 <polygon points="826.7,367.2 837.5,364.1 844.5,368.6 833.7,371.7" fill="#e9eef5"/>
 <g class="tw" style="animation-delay:786ms"><title>9 on Jul 2</title>
-<polygon points="764.1,306.1 771.1,310.7 771.1,372.4 764.1,367.9" fill="#21a1bc"/>
-<polygon points="771.1,310.7 781.9,307.5 781.9,369.3 771.1,372.4" fill="#20829b"/><polygon points="764.1,306.1 774.9,303 781.9,307.5 771.1,310.7" fill="#3dcae4"/></g>
+<polygon points="764.1,306.1 771.1,310.7 771.1,372.4 764.1,367.9" fill="#7351cd"/>
+<polygon points="771.1,310.7 781.9,307.5 781.9,369.3 771.1,372.4" fill="#5d47a7"/><polygon points="764.1,306.1 774.9,303 781.9,307.5 771.1,310.7" fill="#9970f7"/></g>
 <g class="tw" style="animation-delay:692ms"><title>6 on Jun 9</title>
 <polygon points="701.5,317.3 708.5,321.8 708.5,373.1 701.5,368.6" fill="#21a1bc"/>
 <polygon points="708.5,321.8 719.3,318.6 719.3,370 708.5,373.1" fill="#20829b"/><polygon points="701.5,317.3 712.3,314.1 719.3,318.6 708.5,321.8" fill="#3dcae4"/></g>
@@ -368,8 +371,8 @@
 <polygon points="624.3,330.8 631.3,335.3 631.3,378.1 624.3,373.6" fill="#21a1bc"/>
 <polygon points="631.3,335.3 642.1,332.1 642.1,375 631.3,378.1" fill="#20829b"/><polygon points="624.3,330.8 635.1,327.6 642.1,332.1 631.3,335.3" fill="#3dcae4"/></g>
 <g class="tw" style="animation-delay:794ms"><title>9 on Jul 3</title>
-<polygon points="773.5,312.2 780.5,316.8 780.5,378.5 773.5,374" fill="#21a1bc"/>
-<polygon points="780.5,316.8 791.3,313.6 791.3,375.4 780.5,378.5" fill="#20829b"/><polygon points="773.5,312.2 784.3,309.1 791.3,313.6 780.5,316.8" fill="#3dcae4"/></g>
+<polygon points="773.5,312.2 780.5,316.8 780.5,378.5 773.5,374" fill="#7351cd"/>
+<polygon points="780.5,316.8 791.3,313.6 791.3,375.4 780.5,378.5" fill="#5d47a7"/><polygon points="773.5,312.2 784.3,309.1 791.3,313.6 780.5,316.8" fill="#9970f7"/></g>
 <g class="tw" style="animation-delay:700ms"><title>4 on Jun 10</title>
 <polygon points="710.9,331.9 717.9,336.4 717.9,379.2 710.9,374.7" fill="#21a1bc"/>
 <polygon points="717.9,336.4 728.7,333.2 728.7,376.1 717.9,379.2" fill="#20829b"/><polygon points="710.9,331.9 721.7,328.7 728.7,333.2 717.9,336.4" fill="#3dcae4"/></g>
@@ -419,8 +422,8 @@
 <polygon points="604.5,388.3 615.3,385.2 622.3,389.7 611.5,392.8" fill="#e9eef5"/>
 <polygon points="753.7,388.7 764.5,385.6 771.5,390.1 760.7,393.2" fill="#e9eef5"/>
 <g class="tw" style="animation-delay:656ms"><title>9 on May 28</title>
-<polygon points="691.1,327.6 698.1,332.2 698.1,393.9 691.1,389.4" fill="#21a1bc"/>
-<polygon points="698.1,332.2 708.9,329 708.9,390.8 698.1,393.9" fill="#20829b"/><polygon points="691.1,327.6 701.9,324.5 708.9,329 698.1,332.2" fill="#3dcae4"/></g>
+<polygon points="691.1,327.6 698.1,332.2 698.1,393.9 691.1,389.4" fill="#7351cd"/>
+<polygon points="698.1,332.2 708.9,329 708.9,390.8 698.1,393.9" fill="#5d47a7"/><polygon points="691.1,327.6 701.9,324.5 708.9,329 698.1,332.2" fill="#9970f7"/></g>
 <polygon points="628.5,390.1 639.3,387 646.3,391.5 635.5,394.6" fill="#e9eef5"/>
 <polygon points="565.9,390.8 576.7,387.7 583.7,392.2 572.9,395.3" fill="#e9eef5"/>
 <polygon points="715.1,391.2 725.9,388.1 732.9,392.6 722.1,395.7" fill="#e9eef5"/>
@@ -433,8 +436,8 @@
 <polygon points="613.9,394.4 624.7,391.3 631.7,395.8 620.9,398.9" fill="#e9eef5"/>
 <polygon points="551.3,395.1 562.1,392 569.1,396.5 558.3,399.6" fill="#e9eef5"/>
 <g class="tw" style="animation-delay:664ms"><title>9 on May 29</title>
-<polygon points="700.5,333.7 707.5,338.3 707.5,400 700.5,395.5" fill="#21a1bc"/>
-<polygon points="707.5,338.3 718.3,335.1 718.3,396.9 707.5,400" fill="#20829b"/><polygon points="700.5,333.7 711.3,330.6 718.3,335.1 707.5,338.3" fill="#3dcae4"/></g>
+<polygon points="700.5,333.7 707.5,338.3 707.5,400 700.5,395.5" fill="#7351cd"/>
+<polygon points="707.5,338.3 718.3,335.1 718.3,396.9 707.5,400" fill="#5d47a7"/><polygon points="700.5,333.7 711.3,330.6 718.3,335.1 707.5,338.3" fill="#9970f7"/></g>
 <g class="tw" style="animation-delay:570ms"><title>1 on May 6</title>
 <polygon points="637.9,372.3 644.9,376.8 644.9,400.7 637.9,396.2" fill="#87bfce"/>
 <polygon points="644.9,376.8 655.7,373.6 655.7,397.6 644.9,400.7" fill="#6c98a8"/><polygon points="637.9,372.3 648.7,369.1 655.7,373.6 644.9,376.8" fill="#b0ecf8"/></g>
