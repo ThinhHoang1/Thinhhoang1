@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
-<title id="title">Activity skyline</title><desc id="desc">973 contributions in the last 12 months across 94 active days; best day 35 on 2026-07-08.</desc>
+<title id="title">Activity skyline</title><desc id="desc">974 contributions in the last 12 months across 95 active days; best day 35 on 2026-07-08.</desc>
 <style>
 .s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}.m{font-family:ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
 .drift{animation:drift 18s ease-in-out infinite alternate}.d1{animation-duration:23s}.d2{animation-duration:29s}
@@ -25,19 +25,22 @@
 <rect width="1200" height="540" fill="url(#dots)" mask="url(#fade)"/>
 <text class="m" x="40" y="46" font-size="12" letter-spacing="2" fill="#0891b2">02 // ACTIVITY SKYLINE</text>
 <text class="s" x="40" y="74" font-size="22" font-weight="700" fill="#0b1220">One tower per day, last 12 months</text>
-<text class="s" x="40" y="158" font-size="64" font-weight="800" fill="url(#brand)">973</text>
-<text class="s" x="40" y="186" font-size="15" fill="#56627a">contributions · <tspan fill="#0b1220">908</tspan> private · <tspan fill="#0b1220">65</tspan> public</text>
-<text class="s" x="40" y="236" font-size="26" font-weight="700" fill="#0b1220">94</text>
+<text class="s" x="40" y="158" font-size="64" font-weight="800" fill="url(#brand)">974</text>
+<text class="s" x="40" y="186" font-size="15" fill="#56627a">contributions · <tspan fill="#0b1220">908</tspan> private · <tspan fill="#0b1220">66</tspan> public</text>
+<text class="s" x="40" y="236" font-size="26" font-weight="700" fill="#0b1220">95</text>
 <text class="m" x="40" y="255" font-size="11" letter-spacing="1" fill="#56627a">ACTIVE DAYS</text><text class="s" x="160" y="236" font-size="26" font-weight="700" fill="#0b1220">6d</text>
 <text class="m" x="160" y="255" font-size="11" letter-spacing="1" fill="#56627a">LONGEST STREAK</text>
-<text class="s" x="40" y="296" font-size="26" font-weight="700" fill="#0b1220">0d</text>
+<text class="s" x="40" y="296" font-size="26" font-weight="700" fill="#0b1220">1d</text>
 <text class="m" x="40" y="315" font-size="11" letter-spacing="1" fill="#56627a">CURRENT STREAK</text><text class="s" x="160" y="296" font-size="26" font-weight="700" fill="#0b1220">35</text>
 <text class="m" x="160" y="315" font-size="11" letter-spacing="1" fill="#56627a">BEST · JUL 8</text>
 <polygon points="290.4,467.3 363.7,514.9 363.7,523.9 290.4,476.3" fill="#d0d4d9"/>
 <polygon points="363.7,514.9 1149.2,283.5 1149.2,292.5 363.7,523.9" fill="#b2b6be"/>
 <polygon points="290.4,467.3 1075.9,235.9 1149.2,283.5 363.7,514.9" fill="#f7f9fc" stroke="#dde4ef"/>
-<polygon points="1062.3,244.6 1073.1,241.5 1080.1,246 1069.3,249.1" fill="#e9eef5"/>
+<g class="tw" style="animation-delay:1352ms"><title>1 on Dec 13</title>
+<polygon points="1062.3,220.7 1069.3,225.2 1069.3,249.1 1062.3,244.6" fill="#87bfce"/>
+<polygon points="1069.3,225.2 1080.1,222 1080.1,246 1069.3,249.1" fill="#6c98a8"/><polygon points="1062.3,220.7 1073.1,217.5 1080.1,222 1069.3,225.2" fill="#b0ecf8"/></g>
 <polygon points="1047.7,248.9 1058.5,245.8 1065.5,250.3 1054.7,253.4" fill="#e9eef5"/>
+<polygon points="1071.7,250.7 1082.5,247.6 1089.5,252.1 1078.7,255.2" fill="#e9eef5"/>
 <polygon points="1033.1,253.2 1043.9,250.1 1050.9,254.6 1040.1,257.7" fill="#e9eef5"/>
 <polygon points="1057.1,255 1067.9,251.9 1074.9,256.4 1064.1,259.5" fill="#e9eef5"/>
 <polygon points="1018.5,257.5 1029.3,254.4 1036.3,258.9 1025.5,262" fill="#e9eef5"/>
