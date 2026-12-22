@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
-<title id="title">Activity skyline</title><desc id="desc">978 contributions in the last 12 months across 96 active days; best day 35 on 2026-07-08.</desc>
+<title id="title">Activity skyline</title><desc id="desc">984 contributions in the last 12 months across 97 active days; best day 35 on 2026-07-08.</desc>
 <style>
 .s{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif}.m{font-family:ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
 .drift{animation:drift 18s ease-in-out infinite alternate}.d1{animation-duration:23s}.d2{animation-duration:29s}
@@ -25,12 +25,12 @@
 <rect width="1200" height="540" fill="url(#dots)" mask="url(#fade)"/>
 <text class="m" x="40" y="46" font-size="12" letter-spacing="2" fill="#0891b2">02 // ACTIVITY SKYLINE</text>
 <text class="s" x="40" y="74" font-size="22" font-weight="700" fill="#0b1220">One tower per day, last 12 months</text>
-<text class="s" x="40" y="158" font-size="64" font-weight="800" fill="url(#brand)">978</text>
-<text class="s" x="40" y="186" font-size="15" fill="#56627a">contributions · <tspan fill="#0b1220">908</tspan> private · <tspan fill="#0b1220">70</tspan> public</text>
-<text class="s" x="40" y="236" font-size="26" font-weight="700" fill="#0b1220">96</text>
+<text class="s" x="40" y="158" font-size="64" font-weight="800" fill="url(#brand)">984</text>
+<text class="s" x="40" y="186" font-size="15" fill="#56627a">contributions · <tspan fill="#0b1220">908</tspan> private · <tspan fill="#0b1220">76</tspan> public</text>
+<text class="s" x="40" y="236" font-size="26" font-weight="700" fill="#0b1220">97</text>
 <text class="m" x="40" y="255" font-size="11" letter-spacing="1" fill="#56627a">ACTIVE DAYS</text><text class="s" x="160" y="236" font-size="26" font-weight="700" fill="#0b1220">6d</text>
 <text class="m" x="160" y="255" font-size="11" letter-spacing="1" fill="#56627a">LONGEST STREAK</text>
-<text class="s" x="40" y="296" font-size="26" font-weight="700" fill="#0b1220">1d</text>
+<text class="s" x="40" y="296" font-size="26" font-weight="700" fill="#0b1220">2d</text>
 <text class="m" x="40" y="315" font-size="11" letter-spacing="1" fill="#56627a">CURRENT STREAK</text><text class="s" x="160" y="296" font-size="26" font-weight="700" fill="#0b1220">35</text>
 <text class="m" x="160" y="315" font-size="11" letter-spacing="1" fill="#56627a">BEST · JUL 8</text>
 <polygon points="290.4,467.3 363.7,514.9 363.7,523.9 290.4,476.3" fill="#d0d4d9"/>
@@ -45,11 +45,14 @@
 <polygon points="1078.7,212.4 1089.5,209.2 1089.5,252.1 1078.7,255.2" fill="#20829b"/><polygon points="1071.7,207.9 1082.5,204.7 1089.5,209.2 1078.7,212.4" fill="#3dcae4"/></g>
 <polygon points="1033.1,253.2 1043.9,250.1 1050.9,254.6 1040.1,257.7" fill="#e9eef5"/>
 <polygon points="1057.1,255 1067.9,251.9 1074.9,256.4 1064.1,259.5" fill="#e9eef5"/>
-<polygon points="1081.1,256.8 1091.9,253.7 1098.9,258.2 1088.1,261.3" fill="#e9eef5"/>
+<g class="tw" style="animation-delay:1368ms"><title>6 on Dec 22</title>
+<polygon points="1081.1,205.5 1088.1,210 1088.1,261.3 1081.1,256.8" fill="#21a1bc"/>
+<polygon points="1088.1,210 1098.9,206.8 1098.9,258.2 1088.1,261.3" fill="#20829b"/><polygon points="1081.1,205.5 1091.9,202.3 1098.9,206.8 1088.1,210" fill="#3dcae4"/></g>
 <polygon points="1018.5,257.5 1029.3,254.4 1036.3,258.9 1025.5,262" fill="#e9eef5"/>
 <polygon points="1042.5,259.3 1053.3,256.2 1060.3,260.7 1049.5,263.8" fill="#e9eef5"/>
 <polygon points="1066.5,261.1 1077.3,258 1084.3,262.5 1073.5,265.6" fill="#e9eef5"/>
 <polygon points="1003.9,261.8 1014.7,258.7 1021.7,263.2 1010.9,266.3" fill="#e9eef5"/>
+<polygon points="1090.5,262.9 1101.3,259.8 1108.3,264.3 1097.5,267.4" fill="#e9eef5"/>
 <polygon points="1027.9,263.6 1038.7,260.5 1045.7,265 1034.9,268.1" fill="#e9eef5"/>
 <polygon points="1051.9,265.4 1062.7,262.3 1069.7,266.8 1058.9,269.9" fill="#e9eef5"/>
 <polygon points="989.3,266.1 1000.1,263 1007.1,267.5 996.3,270.6" fill="#e9eef5"/>
